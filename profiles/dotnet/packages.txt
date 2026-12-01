@@ -1,0 +1,16 @@
+# .NET SDK (required by Godot 4 C# and modern .NET development)
+dotnet-sdk-10.0         apt=dotnet-sdk-8.0 pacman=dotnet-sdk zypper=dotnet-sdk-8.0
+
+# Mono runtime and development tools for C# (C# scripting, legacy .NET)
+mono-complete           pacman=mono apk=mono
+nuget                   apt=nuget pacman=nuget zypper=nuget apk=-
+
+# Runtime libraries needed by Godot
+fontconfig
+libXcursor              apt=libxcursor1 pacman=libxcursor zypper=libXcursor1
+libwayland-cursor       apt=libwayland-cursor0 pacman=wayland zypper=libwayland-cursor0
+libXi                   apt=libxi6 pacman=libxi zypper=libXi6
+libXinerama             apt=libxinerama1 pacman=libxinerama zypper=libXinerama1
+libXrandr               apt=libxrandr2 pacman=libxrandr zypper=libXrandr2
+libXrender              apt=libxrender1 pacman=libxrender zypper=libXrender1
+pulseaudio-libs         apt=libpulse0 pacman=libpulse zypper=libpulse0

@@ -79,7 +79,8 @@ dotfiles/
 │   ├── dev/                 # JDK + OpenGL libs (every dev-* box)
 │   ├── go/                  # golang + GOPATH
 │   ├── rust/                # gcc + rustup
-│   └── cpp/                 # cmake, g++, glfw, assimp, glm, benchmark…
+│   ├── cpp/                 # cmake, g++, glfw, assimp, glm, benchmark…
+│   └── dotnet/              # .NET SDK, Mono runtime & SDK, nuget, Godot X11/audio deps (C#, Godot, scripting)
 └── lib/                     # implementation (bash)
 ```
 
@@ -208,6 +209,7 @@ additional_flags="--env DOTFILES_PROFILES=dev,rust"
 | `dev-rust` | `dotfiles-fedora` (local) | `dev,rust` | |
 | `dev-cpp` | `dotfiles-fedora` (local) | `dev,cpp` | |
 | `dev-java` | `dotfiles-fedora` (local) | `dev` | The JDK comes from the `dev` profile |
+| `dev-dotnet` | `dotfiles-fedora` (local) | `dev,dotnet` | .NET SDK, Mono runtime & SDK, nuget, Godot deps (C#, Godot, scripting) |
 
 ### Creating, updating and deleting boxes
 

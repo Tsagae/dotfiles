@@ -27,7 +27,7 @@ Setup
   host [step...]            Full setup of a Fedora GNOME host. Without steps runs all of:
                               ${HOST_STEPS[*]}
   container [profile...]    Unattended setup of a distrobox (any distro). Profiles are
-                            folders in profiles/ (e.g. dev go rust cpp java). Also read
+                            folders in profiles/ (e.g. dev go rust cpp java dotnet). Also read
                             from \$DOTFILES_PROFILES.
 
 Maintenance
