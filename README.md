@@ -71,7 +71,8 @@ dotfiles/
 │   ├── flatpaks.txt         # Flathub app IDs
 │   ├── gnome-extensions.txt # extension UUIDs
 │   ├── dconf-paths.txt      # which dconf dirs/keys are tracked
-│   └── dconf.ini            # tracked GNOME settings (keybindings, dash favourites)
+│   ├── dconf.ini            # tracked GNOME settings (keybindings, dash favourites)
+│   └── laptop.sh            # optional manual laptop-specific tweaks (not run by `dotfiles host`)
 ├── distrobox/
 │   ├── Containerfile.fedora # local Fedora base image (pre-installs packages/base.txt)
 │   └── distrobox.ini        # box definitions (distrobox-assemble format)
@@ -90,6 +91,7 @@ dotfiles/
 
 ```
 dotfiles host [step...]           Full host setup, or only the given steps
+dotfiles laptop                   Optional laptop-specific host setup (manual, host/laptop.sh)
 dotfiles container [profile...]   Distrobox setup (normally run automatically)
 dotfiles link                     (Re)create the symlinks from home/ into $HOME
 dotfiles update                   git pull + link
@@ -134,6 +136,10 @@ Steps, in order (each one can also be run alone, e.g. `dotfiles host flatpaks gn
 When it finishes, **log out and back in** to pick up zsh and the GNOME settings.
 
 > If the repo was cloned over HTTPS, its push URL is switched to `git@github.com:Tsagae/dotfiles.git` automatically, so `git push` works with your SSH key.
+
+### Laptop-specific config (optional)
+
+`host/laptop.sh` (also runnable via `dotfiles laptop`) is **not** run by `dotfiles host` and is meant to be executed manually on your laptop when needed. Currently it disables AMD Adaptive Backlight Modulation (`amdgpu.abmlevel=0`) across all kernels using `grubby`.
 
 ### Existing files
 

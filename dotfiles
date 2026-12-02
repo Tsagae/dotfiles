@@ -26,6 +26,7 @@ Usage: dotfiles <command> [args]
 Setup
   host [step...]            Full setup of a Fedora GNOME host. Without steps runs all of:
                               ${HOST_STEPS[*]}
+  laptop                    Optional laptop-specific host setup (manual, host/laptop.sh)
   container [profile...]    Unattended setup of a distrobox (any distro). Profiles are
                             folders in profiles/ (e.g. dev go rust cpp java dotnet). Also read
                             from \$DOTFILES_PROFILES.
@@ -81,6 +82,10 @@ cmd_host() {
 	done
 	section "Done"
 	ok "Host setup complete. Log out and back in to pick up the new shell and settings."
+}
+
+cmd_laptop() {
+	FORCE="$FORCE" bash "$DOTFILES_DIR/host/laptop.sh" "$@"
 }
 
 # ------------------------------------------------------------- container ----
@@ -199,6 +204,7 @@ main() {
 	shift || true
 	case "$cmd" in
 	host) cmd_host "$@" ;;
+	laptop) cmd_laptop "$@" ;;
 	container) cmd_container "$@" ;;
 	_container-user) cmd_container_user "$@" ;;
 	link) cmd_link ;;
