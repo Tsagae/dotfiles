@@ -81,7 +81,9 @@ dotfiles/
 │   ├── go/                  # golang + GOPATH
 │   ├── rust/                # gcc + rustup
 │   ├── cpp/                 # cmake, g++, glfw, assimp, glm, benchmark…
-│   └── dotnet/              # .NET SDK, Mono runtime & SDK, nuget, Godot X11/audio deps (C#, Godot, scripting)
+│   ├── dotnet/              # .NET SDK, Mono runtime & SDK, nuget, Godot X11/audio deps (C#, Godot, scripting)
+│   ├── python/              # python3, pip, python3-devel, uv, gcc
+│   └── zed/                 # Zed editor + Linux GUI/Vulkan/Wayland/X11 runtime deps
 └── lib/                     # implementation (bash)
 ```
 
@@ -216,6 +218,7 @@ additional_flags="--env DOTFILES_PROFILES=dev,rust"
 | `dev-cpp` | `dotfiles-fedora` (local) | `dev,cpp` | |
 | `dev-java` | `dotfiles-fedora` (local) | `dev` | The JDK comes from the `dev` profile |
 | `dev-dotnet` | `dotfiles-fedora` (local) | `dev,dotnet` | .NET SDK, Mono runtime & SDK, nuget, Godot deps (C#, Godot, scripting) |
+| `dev-python` | `dotfiles-fedora` (local) | `dev,python,zed` | Python 3 + uv + Zed editor |
 
 ### Creating, updating and deleting boxes
 

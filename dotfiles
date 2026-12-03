@@ -28,7 +28,7 @@ Setup
                               ${HOST_STEPS[*]}
   laptop                    Optional laptop-specific host setup (manual, host/laptop.sh)
   container [profile...]    Unattended setup of a distrobox (any distro). Profiles are
-                            folders in profiles/ (e.g. dev go rust cpp java dotnet). Also read
+                            folders in profiles/ (e.g. dev go rust cpp java dotnet python zed). Also read
                             from \$DOTFILES_PROFILES.
 
 Maintenance
